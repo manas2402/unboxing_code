@@ -19,7 +19,7 @@ jobs:
 
       - name: Install browser
         run: >
-          mvn -B test-compile exec: java
+          mvn -B test-compile exec:java
           -Dexec.mainClass=com.microsoft.playwright.CLI
           -Dexec.args="install --with-deps chromium"
 
